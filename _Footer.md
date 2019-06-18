@@ -1,1 +1,1 @@
-![up](https://github.com/mk11-mortal-kombat/mk11-mortal-kombat.github.io.wiki.git)
+`<html><head><meta name="viewport" content="width=device-width"></head><body><video controls="" autoplay="" name="media"><source src="https://cdn-prod.mortalkombat.com/video/kombat-pack.mp4" type="video/mp4"></video></body></html>'
